@@ -78,14 +78,12 @@ int	compare(int a, int b, int flag)
 
 void	calculate_costa(t_list *stack_b, int s)
 {
-	int	i;
 	int	odd;
 
 	if (s % 2 == 0)
 		odd = 1;
 	else
 		odd = 0;
-	i = 0;
 	while (stack_b)
 	{
 		if (stack_b->index <= s / 2)

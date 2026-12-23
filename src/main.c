@@ -74,7 +74,8 @@ int	main(int argc, char **argv)
 
 	if (argc == 1)
 		return (0);
-	number_list = stacks(check_error(1, &argc, argv), argc, &stack_a, &stack_b);
+	number_list = check_error(1, &argc, argv);
+	number_list = stacks(number_list, argc, &stack_a, &stack_b);
 	num_count = argc;
 	if (num_count == 2)
 		sort_two(&stack_a);
